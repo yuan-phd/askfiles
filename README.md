@@ -41,6 +41,8 @@ Download the file for your system from the [v1.0.0 release](https://github.com/y
 
 On first start, AskFiles checks the computer's memory, downloads the matching models and opens. Add a folder or some files, wait for indexing to finish, and ask. The [user guide](docs/user-guide.md) covers the rest, including what AskFiles does not do well.
 
+To skip the 10 GB model download, quit AskFiles on a computer that already has the models and copy its `ollama` and `models` folders into the same data folder on the new computer (`~/Library/Application Support/AskFiles` on Mac, `%APPDATA%\AskFiles` on Windows) after opening AskFiles there once. This works only for computers with 32 GB of memory or more.
+
 ## What it does
 
 | Page    | What it is for                                                                                                                |
